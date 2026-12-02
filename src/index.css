@@ -33,7 +33,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #fb95ff;
-    --text-h: #f3f4f6;
+    --text-h: #ff13a5;
     --bg: #16171d;
     --border: #2e303a;
     --code-bg: #1f2028;
@@ -109,4 +109,4 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
-body { background: #f5f5f5; }
+body { background: #4f4f4f; }
