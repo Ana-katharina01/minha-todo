@@ -11,4 +11,5 @@ adicionar (POST) e excluir (DELETE). Ao recarregar a página, a lista continua l
    com as chaves do seu app no Back4App.
 3. `npm run dev`
 
-Site publicado: COLE_AQUI_O_LINK_DA_VERCEL
+Site publicado: COLE_AQUI_O_LINK_DA_VERCEL 
+Desenvolvido por Ana Katharina
